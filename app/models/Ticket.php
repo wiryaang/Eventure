@@ -1,4 +1,3 @@
-
 <?php
 
 class Ticket {
@@ -36,4 +35,4 @@ class Ticket {
         ]);
     }
 }
-?>
+
