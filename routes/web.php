@@ -1,4 +1,3 @@
-
 <?php
 
 return [
@@ -93,4 +92,4 @@ return [
 'analytics' => ['AnalyticsController', 'index']
 ];
 
-?>
+
