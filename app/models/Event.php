@@ -1,4 +1,3 @@
-
 <?php
 
 class Event {
@@ -105,4 +104,4 @@ class Event {
         return $stmt->execute([':id' => $id]);
     }
 }
-?>
+
