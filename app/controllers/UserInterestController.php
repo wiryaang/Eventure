@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../models/UserInterest.php';
 require_once __DIR__ . '/../../config/database.php';
