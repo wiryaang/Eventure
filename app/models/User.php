@@ -1,4 +1,3 @@
-
 <?php
 
 class User {
@@ -39,4 +38,4 @@ class User {
         return false;
     }
 }
-?>
+
