@@ -1,4 +1,3 @@
-
 <?php
 class Recommendation {
     private $db;
@@ -71,4 +70,4 @@ class Recommendation {
         return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
 }
-?>
+

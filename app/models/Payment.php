@@ -1,4 +1,3 @@
-
 <?php
 class Payment {
     private $db;
@@ -75,4 +74,3 @@ class Payment {
     }
 }
 }
-?>

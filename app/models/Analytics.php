@@ -1,4 +1,3 @@
-
 <?php
 class Analytics {
     private $db;
@@ -73,4 +72,4 @@ class Analytics {
         ];
     }
 }
-?>
+

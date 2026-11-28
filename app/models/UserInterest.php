@@ -1,4 +1,3 @@
-
 <?php
 class UserInterest {
     private $db;
@@ -61,4 +60,4 @@ class UserInterest {
         }
     }
 }
-?>
+
